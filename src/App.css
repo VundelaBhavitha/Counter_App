@@ -1,38 +1,105 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background-color: #ddeaee;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.counter-container {
+  background-color: white;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 40px;
+  width: fit-content;
+  margin: auto;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.counter {
+  display: inline-block;
+  font-size: 4rem;
+  font-weight: bold;
+  padding: 30px 50px;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.counter-box {
+  display: inline-block;
+  font-size: 4rem;
+  font-weight: bold;
+  padding: 30px 50px;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+input[type="number"] {
+  width: 50px;
+  padding: 6px;
+  font-size: 16px;
+  text-align: center;
+  border: 1px solid #888;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button.increment {
+  background-color: #b76ac3;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+button.increment:hover {
+  background-color: #5848e5;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button.decrement {
+  background-color: #9bd249;
+  color: white;
+}
+
+button.decrement:hover {
+  background-color: #da190b;
+}
+
+button.reset {
+  background-color: #e28137;
+  color: white;
+}
+
+button.reset:hover {
+  background-color: #d4b3d2;
+}
+
+.checkbox {
+  margin-top: 15px;
+  font-size: 16px;
 }
